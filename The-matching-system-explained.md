@@ -7,6 +7,7 @@ They are [MinHash](https://en.wikipedia.org/wiki/MinHash) objects used for the p
 2. api recognition
 
 ex. if 0x4000 is the address of the import table entry `printf`, in the internal state of the translator the address is associated to the `API:printf` string
+
 3. addresses abstraction
 
 ex. each address targeted by a jump outside the procedure is associated to a number that keeps the order
