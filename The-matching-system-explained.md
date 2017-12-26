@@ -1,0 +1,1 @@
+If you look inside a json file produced by Carbonara-CLI you can see that for every analyzed procedure there are two fields: vexhash and flowhash.
