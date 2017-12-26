@@ -37,7 +37,7 @@ ex. (considering a function at address 0x6000 and `puts` got entry at 0x1000)
 ```
 5. instructions not supported by the VEX IR (like the x86 hlt) are substituted with placeholders
 6. VEX IR lifting (IR borrowed from [Valgrind](http://valgrind.org/))
-7. register juice (indexing based on register comparison order)
+7. register juice (indexing based on register order of appearance)
 
 ex. (i use an assembly-like language because VEX is not very readable)
 ```asm
