@@ -46,8 +46,8 @@ ADD EAX, EBX          ADD R0, R1          ADD ECX, EDI
 RET                   RET                 RET
 ```
 8. substitute the addresses with the abstracted addresses used to build flowhash
-9. substitute addresses corresponding to program counter increments with a placeholder
+9. substitute addresses corresponding to the program counter incrementation in the fetch phase with a placeholder
 
-ex. `PUT(_PC_) = _NEXT_`
+ex. `PUT(_PC_) = 0x6040  --->  PUT(_PC_) = _NEXT_`
 
 10. vexhash is the minhash of all remanaged VEX instructions.
