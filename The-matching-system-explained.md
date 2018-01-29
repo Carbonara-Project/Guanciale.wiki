@@ -51,4 +51,6 @@ RET                   RET                 RET
 
 ex. `PUT(_PC_) = 0x6040  --->  PUT(_PC_) = _NEXT_`
 
-10. vexhash is the minhash of all remanaged VEX instructions.
+10. group vex instructions in bi-grams to maintain a partial order relationship
+
+11. vexhash is the minhash representing the set of bigrams.
